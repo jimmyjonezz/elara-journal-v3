@@ -7,7 +7,7 @@ import { LLMClient } from "../../interfaces/llm"
 // но openai SDK проходит. Поэтому только SDK.
 
 const API_KEY = process.env.OPENROUTER_API_KEY
-const MODEL = process.env.OPENROUTER_MODEL || "baidu/ernie-5.5-flash-preview:free"
+const MODEL = process.env.OPENROUTER_MODEL || "nvidia/nemotron-3-ultra-550b-a55b:free"
 
 export class OpenRouterClient implements LLMClient {
   private client: OpenAI
