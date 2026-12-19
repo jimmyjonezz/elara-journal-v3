@@ -9,7 +9,7 @@
         "налёт\\w*"
       ],
       "count": 22,
-      "exhaustion": 3.5602108812977686
+      "exhaustion": 3.2041897931679917
     },
     "old_woman": {
       "id": "old_woman",
@@ -20,7 +20,7 @@
         "старая\\w*\\s*женщин\\w*"
       ],
       "count": 20,
-      "exhaustion": 7.29
+      "exhaustion": 6.561
     },
     "boat_shore": {
       "id": "boat_shore",
@@ -32,7 +32,7 @@
         "набережн\\w*"
       ],
       "count": 15,
-      "exhaustion": 0.7144414418251884
+      "exhaustion": 0.6429972976426696
     },
     "drop_water": {
       "id": "drop_water",
@@ -42,8 +42,8 @@
         "капае\\w*",
         "капнул\\w*"
       ],
-      "count": 11,
-      "exhaustion": 3.27391132094649
+      "count": 12,
+      "exhaustion": 4.77391132094649
     },
     "white_stripe": {
       "id": "white_stripe",
@@ -55,7 +55,7 @@
         "метк\\w*"
       ],
       "count": 11,
-      "exhaustion": 1.3592589938044932
+      "exhaustion": 1.223333094424044
     },
     "letter_k": {
       "id": "letter_k",
@@ -67,7 +67,7 @@
         "букв\\w*\\s*«?к»?"
       ],
       "count": 14,
-      "exhaustion": 1.2989427200304007
+      "exhaustion": 1.1690484480273606
     },
     "coffee_tea": {
       "id": "coffee_tea",
@@ -79,8 +79,8 @@
         "чашк\\w*",
         "стакан\\w*"
       ],
-      "count": 26,
-      "exhaustion": 7.29
+      "count": 27,
+      "exhaustion": 8.79
     },
     "window_light": {
       "id": "window_light",
@@ -93,7 +93,7 @@
         "свет\\w*"
       ],
       "count": 27,
-      "exhaustion": 10
+      "exhaustion": 9
     },
     "phone_call": {
       "id": "phone_call",
@@ -106,7 +106,7 @@
         "позвон\\w*"
       ],
       "count": 5,
-      "exhaustion": 1.0389082981106994
+      "exhaustion": 0.9350174682996295
     },
     "door_entrance": {
       "id": "door_entrance",
@@ -118,7 +118,7 @@
         "коридор\\w*"
       ],
       "count": 24,
-      "exhaustion": 9
+      "exhaustion": 8.1
     },
     "bed_sleep": {
       "id": "bed_sleep",
@@ -133,7 +133,7 @@
         "спал\\w*"
       ],
       "count": 8,
-      "exhaustion": 1.890876674751901
+      "exhaustion": 1.701789007276711
     },
     "writing_process": {
       "id": "writing_process",
@@ -148,8 +148,8 @@
         "письмо\\w*",
         "запис\\w*"
       ],
-      "count": 31,
-      "exhaustion": 8.904900000000001
+      "count": 32,
+      "exhaustion": 10
     },
     "rain_weather": {
       "id": "rain_weather",
@@ -163,7 +163,7 @@
         "сырост\\w*"
       ],
       "count": 12,
-      "exhaustion": 6.825816251972974
+      "exhaustion": 6.143234626775676
     },
     "dream_letters": {
       "id": "dream_letters",
@@ -175,8 +175,8 @@
         "вяз[ьи]\\w*",
         "трещин\\w*"
       ],
-      "count": 32,
-      "exhaustion": 9
+      "count": 33,
+      "exhaustion": 10
     },
     "whispers_voice": {
       "id": "whispers_voice",
@@ -189,7 +189,7 @@
         "дыхан\\w*",
         "дыш\\w*"
       ],
-      "count": 30,
+      "count": 31,
       "exhaustion": 10
     },
     "city_sounds": {
@@ -203,7 +203,7 @@
         "машин\\w*"
       ],
       "count": 22,
-      "exhaustion": 8.1
+      "exhaustion": 7.29
     },
     "food_meal": {
       "id": "food_meal",
@@ -216,7 +216,7 @@
         "хлеб\\w*"
       ],
       "count": 18,
-      "exhaustion": 3.8742048900000006
+      "exhaustion": 3.4867844010000004
     },
     "stare_observation": {
       "id": "stare_observation",
@@ -229,7 +229,7 @@
         "смотрит\\w*"
       ],
       "count": 10,
-      "exhaustion": 3.2716439463110563
+      "exhaustion": 2.944479551679951
     },
     "mom_family": {
       "id": "mom_family",
@@ -241,7 +241,7 @@
         "родственник\\w*"
       ],
       "count": 11,
-      "exhaustion": 1.6677181699666568
+      "exhaustion": 1.5009463529699911
     },
     "cold_warm": {
       "id": "cold_warm",
@@ -253,7 +253,7 @@
         "мёрз\\w*",
         "зябк\\w*"
       ],
-      "count": 26,
+      "count": 27,
       "exhaustion": 10
     },
     "memory_forget": {
@@ -265,7 +265,7 @@
         "вспомн\\w*",
         "помн\\w*"
       ],
-      "count": 30,
+      "count": 31,
       "exhaustion": 10
     },
     "mirror_reflection": {
@@ -277,11 +277,11 @@
         "двойник\\w*",
         "себя\\s*в\\s*зеркал\\w*"
       ],
-      "count": 3,
-      "exhaustion": 0.7168517036950863
+      "count": 4,
+      "exhaustion": 2.2168517036950863
     }
   },
-  "totalScanned": 52,
+  "totalScanned": 53,
   "scannedIds": [
     "c30b513a-a40f-4ee6-8198-8fe9bef8e9e0",
     "6edcecbd-09ad-4386-aff7-9e4b1607d0f2",
@@ -334,6 +334,7 @@
     "828088b5-2edf-45bb-806e-b816dd3a0b1d",
     "4d1b2385-1c69-411d-bd38-39642b577730",
     "8b97b2f1-6e47-4c76-b07c-dea1c2c063e4",
-    "fe258afe-c3e4-4248-a1b1-e7526b5242d7"
+    "fe258afe-c3e4-4248-a1b1-e7526b5242d7",
+    "e9b0ea66-afc5-4b08-869c-bffb91bd3dc4"
   ]
 }
